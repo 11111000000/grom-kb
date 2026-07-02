@@ -1,0 +1,4450 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://11111000000.github.io/grom-kb/03-Research/Site-Redesign-Plan/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>🎨 Аудит и рекомендации: дизайн, структура, тексты - ГРОМ38 — База знаний</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="ГРОМ38 — База знаний" class="md-header__button md-logo" aria-label="ГРОМ38 — База знаний" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ГРОМ38 — База знаний
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              🎨 Аудит и рекомендации: дизайн, структура, тексты
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-label="Тёмная тема"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Тёмная тема" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-label="Светлая тема"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Светлая тема" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/11111000000/grom-kb" title="Перейти к репозиторию" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    grom-kb
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Вкладки" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Главная
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../01-Project/MOC-Project/" class="md-tabs__link">
+          
+  
+  
+  Проект
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../02-Audit/MOC-Audit/" class="md-tabs__link">
+          
+  
+  
+  Аудит
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Comparisons/Before-After/" class="md-tabs__link">
+          
+  
+  
+  Сравнения
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../MOC-Research/" class="md-tabs__link">
+          
+  
+  
+  Исследования
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../04-Competitors/MOC-Competitors/" class="md-tabs__link">
+          
+  
+  
+  Конкуренты
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../05-Content-Plan/MOC-Content/" class="md-tabs__link">
+          
+  
+  
+  Контент-план
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../06-Design/MOC-Design/" class="md-tabs__link">
+          
+  
+  
+  Дизайн
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../07-Technical/MOC-Tech/" class="md-tabs__link">
+          
+  
+  
+  Технологии
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../08-Marketing/MOC-Marketing/" class="md-tabs__link">
+          
+  
+  
+  Маркетинг
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../09-Decisions/MOC-Decisions/" class="md-tabs__link">
+          
+  
+  
+  Решения
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../10-Templates/" class="md-tabs__link">
+          
+  
+  
+  Шаблоны
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="ГРОМ38 — База знаний" class="md-nav__button md-logo" aria-label="ГРОМ38 — База знаний" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ГРОМ38 — База знаний
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/11111000000/grom-kb" title="Перейти к репозиторию" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    grom-kb
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Проект
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Проект
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-Project/MOC-Project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-Project/Business-Model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Бизнес-модель
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-Project/Goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Цели
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-Project/Assortment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ассортимент
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-Project/Update-Plan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    План обновления
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Аудит
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Аудит
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/MOC-Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/00-Full-Report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Полный отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/Technical-Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Технический аудит
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/UX-Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX-аудит
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/SEO-Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SEO-аудит
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/Content-Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контент-аудит
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/Visual-Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Визуальный аудит
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/Schema-Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema-аудит
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/Epistemic-Audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Эпистемический аудит
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/Critical-Issues/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Критические проблемы
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/Bugs-%D0%91%D0%B0%D0%B3%D0%B8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Баги
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/Second-Audit-2026-06-28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Второй аудит
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Audit/Site-Audit-v2-Astro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Аудит нового сайта (Astro)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Сравнения
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Сравнения
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Comparisons/Before-After/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Старая vs новая (WP→Astro)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Исследования
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Исследования
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MOC-Research/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Target-Audience/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Целевая аудитория
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Positioning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Позиционирование
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Brand-Platform/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Бренд-платформа
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Personas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Персоны
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Tone-of-Voice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Тон общения
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Value-Proposition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ценностное предложение
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Customer-Journey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Путь клиента
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Analytics-Dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Аналитический дашборд
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Конкуренты
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Конкуренты
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/MOC-Competitors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/Competitor-Matrix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Матрица конкурентов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/SWOT-GROM/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SWOT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/Market-Map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Карта рынка
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/Market-Size/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Объём рынка
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/Market-Trends/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Тренды
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/Pricing-Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Анализ цен
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/Nordway/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nordway
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/SkatePRO/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SkatePRO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/Izhevsk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ижевские
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Competitors/Open-Questions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Открытые вопросы
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контент-план
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Контент-план
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-Content-Plan/MOC-Content/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-Content-Plan/Content-Pillars/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контент-столпы
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-Content-Plan/Content-Calendar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контент-календарь
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-Content-Plan/Blog-Topics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Темы блога
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-Content-Plan/Product-Copy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Копирайтинг товаров
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-Content-Plan/Customer-Reviews/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отзывы клиентов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Дизайн
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Дизайн
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/MOC-Design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/Design-Concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Диалектический анализ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/Design-Implementation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Реализация дизайна
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/Brand-Identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Айдентика
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/Logo-Concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Концепции логотипа
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/Color-Palette/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Палитра
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/Typography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Типографика
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/UI-Kit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UI-Kit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/Homepage-Layout/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная страница
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/Product-Page-Layout/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Страница товара
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Design/Category-Page-Layout/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Каталог
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Технологии
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Технологии
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/MOC-Tech/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/Stack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Стек
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/Stack-Dialectic-Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Диалектический анализ стека
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/Stack-Dao-Small-Backend/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Малый бэкенд
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/Local-Dev-Environment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Локальная разработка
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/Hosting-RF-Recommendation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Хостинг в РФ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/Technical-Checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Чеклист
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/Schema-Fix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/SEO-Tech/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SEO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Technical/Performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Производительность
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Маркетинг
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Маркетинг
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08-Marketing/MOC-Marketing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08-Marketing/Launch-Plan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Запуск
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08-Marketing/Social-Media/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Соцсети
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08-Marketing/Advertising/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Реклама
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08-Marketing/Email-Marketing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Email
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Решения
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Решения
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09-Decisions/MOC-Decisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09-Decisions/Log/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Журнал
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09-Decisions/ADR-001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-001
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09-Decisions/ADR-002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-002
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09-Decisions/ADR-003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-003
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Шаблоны
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Шаблоны
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../10-Templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    README
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🩺 1. Диагноз: что сейчас на сайте
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🩺 1. Диагноз: что сейчас на сайте">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#appswebsrcpagesindexastro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Главная (apps/web/src/pages/index.astro)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#product-page-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Карточка товара (по Product-Page-Layout)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#brand-identity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Брендинг (Brand-Identity)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 2. Главный вывод: что должна делать главная
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛠 3. Конкретные рекомендации по дизайну
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🛠 3. Конкретные рекомендации по дизайну">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-hero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Hero: пересобрать под новые данные
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Каталог: разделить на сегменты
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-baikal-market-premium-strategy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Новые секции (по Baikal-Market и Premium-Strategy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Цвет и типографика: не трогать
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 4. Рекомендации по текстам
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📝 4. Рекомендации по текстам">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-tone-of-voice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1. Tone-of-Voice — сохранить
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2. Слоганы: варианты для теста
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-pro-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3. Карточка PRO-товара: шаблон
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-ui-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4. Имя мастера в карточке — отдельный UI-элемент
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-hrc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5. HRC в карточке — обязательно
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#46-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6. Блог на главной: превью 3 статей
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#47-faq-sku" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7. FAQ: расширить под новые SKU
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#48-footer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8. Слоган подвала (footer)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧭 5. Рекомендации по структуре
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🧭 5. Рекомендации по структуре">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1. Главная: новая последовательность секций
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#511" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1.1. Текстовая развёртка
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-pro-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2. Карточка товара: добавить PRO-блоки
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-pro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3. Отдельная страница /pro
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-tours" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4. Отдельная страница /tours
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#55-o-proizvodstve-about" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5. Страница /o-proizvodstve (или /about)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#56" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.6. Блог: создать структуру
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#57-sravnenie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.7. Отдельная страница /sravnenie (сравнение)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#58-en-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.8. EN-страницы для блогеров
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📋 6. План изменений по приоритетам
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📋 6. План изменений по приоритетам">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#p0-07072026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P0 — критично, до 07.07.2026
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#p1-21072026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P1 — до 21.07.2026
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#p2-21082026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P2 — до 21.08.2026
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#p3-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P3 — до конца 2026
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ 7. Ограничения
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 Связанные документы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🏷 Теги
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">🎨 Аудит и рекомендации: дизайн, структура, тексты<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p>Что менять на гром38.рф исходя из исследования рынка (TRIZ, Premium-Strategy, Baikal-Market, Research-Plan).</p>
+</blockquote>
+<p><strong>Дата:</strong> 01.07.2026
+<strong>Источник правды:</strong> Astro-проект в <code>apps/web/src/</code>, документация в <code>06-Design/</code>, <a href="../TRIZ-Strategy/">TRIZ-Strategy</a>, <a href="../Premium-Strategy/">Premium-Strategy</a>, <a href="../Baikal-Market/">Baikal-Market</a>, <a href="../Research-Plan/">Research-Plan</a>.</p>
+<hr />
+<h2 id="1">🩺 1. Диагноз: что сейчас на сайте<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<h3 id="appswebsrcpagesindexastro">Главная (<code>apps/web/src/pages/index.astro</code>)<a class="headerlink" href="#appswebsrcpagesindexastro" title="Permanent link">&para;</a></h3>
+<p>Структура: Hero → Технология → Отзывы → Каталог → Калькулятор → CTA. Шесть секций, всё в одном языковом блоке (3 языка в массиве).</p>
+<p>Что работает:
+- <strong>Hero сильный.</strong> Метрики 109 отзывов / 700 км / 110 кг читаются сразу. Плашка с имитацией продукта — неожиданно, запоминается.
+- <strong>Брендинг.</strong> Палитра <code>#1e4a62</code> / <code>#9fc2e8</code> / <code>#f4b942</code> / <code>#1e2f3a</code> соблюдена. Логотип v1 (favicon) и v5 (горизонтальный) на месте.
+- <strong>Базовый SEO.</strong> Schema.org Organization заполнена. Три языка: ru, en, zh.
+- <strong>Калькулятор размера.</strong> Реально полезный инструмент.</p>
+<p>Что не работает (по новым данным):
+- <strong>Hero-плашка</strong> показывает SKU 001 за 9 200 ₽. Цена одного SKU. Не отражает новую линейку, не отражает 22 000 ₽ PRO.
+- <strong>Hero-subtitle</strong> абстрактный: «озёрные коньки для открытого льда». После исследования — это не главный сигнал. Главный сигнал теперь — <strong>«Сделано в Ангарске. Испытано на Байкале»</strong>.
+- <strong>Нет раздела PRO / Heritage.</strong> 6 SKU — только базовая линейка. После <a href="../Premium-Strategy/">Premium-Strategy</a> нужно +4 SKU (PRO-Baikal 14K, PRO-Tour 16K, Heritage 22K, Custom 25K).
+- <strong>Отзывы = 3 штуки.</strong> В базе 109. Hero показывает «109», а секция отзывов — только три. Диссонанс.
+- <strong>Каталог = 6 SKU на одной странице.</strong> После новой линейки — 10 SKU на одной странице. Нужна фильтрация.
+- <strong>Нет блока «Для туристов на Байкале»</strong> — а это, по <a href="../Baikal-Market/">Baikal-Market</a>, самый жирный канал.
+- <strong>Нет блока «Прокат»</strong> — а у АльпИндустрии-Тур нет своего проката, это прямой канал.
+- <strong>Нет блога.</strong> <a href="../../05-Content-Plan/Blog-Topics/">Blog-Topics</a> есть, а на сайте нет превью статей.
+- <strong>Нет английской страницы для Michaela Carrot и других зарубежных блогеров.</strong> ru/en/zh переключатель языка есть, но контент под англоязычную аудиторию не выделен.</p>
+<h3 id="product-page-layout">Карточка товара (по <a href="../../06-Design/Product-Page-Layout/">Product-Page-Layout</a>)<a class="headerlink" href="#product-page-layout" title="Permanent link">&para;</a></h3>
+<p>Макет продуманный: галерея + sticky-информация, описание, характеристики, видео, FAQ, отзывы, cross-sell, CTA. Детальная проработка.</p>
+<p>Что не работает:
+- <strong>Характеристики скрыты в тексте описания</strong> (см. <a href="../../01-Project/Assortment/">Assortment</a>: «Технические характеристики НЕ вынесены в таблицу attributes»). Это критично для PRO-сегмента.
+- <strong>HRC не указан.</strong> Премиум-покупатель ждёт число. Lundhags пишет 58Rc открыто. ГРОМ — нет.
+- <strong>Нет серийного номера на странице товара.</strong> По <a href="../Premium-Strategy/">Premium-Strategy</a> каждый PRO-экземпляр получает серийник. Сайт должен это показывать.
+- <strong>Нет имени мастера.</strong> По <a href="../Premium-Strategy/">Premium-Strategy</a> — критично для премиум-позиционирования.</p>
+<h3 id="brand-identity">Брендинг (<a href="../../06-Design/Brand-Identity/">Brand-Identity</a>)<a class="headerlink" href="#brand-identity" title="Permanent link">&para;</a></h3>
+<p>Логотип, палитра, типографика — на месте. Но в разделе «Применение» нет упоминания сайта как канала, где бренд должен особенно звучать.</p>
+<p>Что не работает:
+- <strong>Шрифты указаны (Inter, TT Norms Pro, Unbounded), но в коде я видел <code>font-display</code> и <code>font-mono</code>.</strong> Не факт, что TT Norms и Unbounded реально подключены. Нужно проверить <code>tailwind.config</code> или <code>@import</code> в Base.astro.
+- <strong>Hero-шрифт</strong> с <code>font-display font-black uppercase</code> — это Unbounded? Или что-то другое? Без проверки нельзя сказать.
+- <strong>Фотостиль</strong> определён как «lifestyle — люди на льду». На сайте сейчас фото вообще нет — только имитация продукта в Hero и SVG-узоры.</p>
+<hr />
+<h2 id="2">🎯 2. Главный вывод: что должна делать главная<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
+<p>Главная страница должна за <strong>3 секунды</strong> ответить на четыре вопроса:
+1. <strong>Кто вы?</strong> — ГРОМ, мастерская в Ангарске, байкальский бренд.
+2. <strong>Что вы продаёте?</strong> — озёрные коньки (байсы), лезвия, аксессуары. Теперь ещё и PRO-серия.
+3. <strong>Почему вам верить?</strong> — собственное производство, 700 км на льду, 109 отзывов 5.00.
+4. <strong>Что делать прямо сейчас?</strong> — выбрать лезвие по размеру, посмотреть каталог, прочитать историю.</p>
+<p>Сейчас главная отвечает на 3 из 4. Не отвечает на «почему PRO стоит 14 000 ₽, а базовый — 9 200 ₽». Не отвечает «для туристов на Байкале у нас есть прокат / готовые комплекты».</p>
+<hr />
+<h2 id="3">🛠 3. Конкретные рекомендации по дизайну<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
+<h3 id="31-hero">3.1. Hero: пересобрать под новые данные<a class="headerlink" href="#31-hero" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>graph TB
+    subgraph "Hero-секция (пересобранная)"
+        A[Логотип v5 Blade-Lettermark&lt;br/&gt;по центру]
+        B[Слоган:&lt;br/&gt;«Сделано в Ангарске.&lt;br/&gt;Испытано на Байкале.»]
+        C[Subtitle:&lt;br/&gt;«Озёрные коньки для открытого льда»]
+    end
+
+    subgraph "Три колонки SKU"
+        D1[Базовая&lt;br/&gt;7 800 ₽&lt;br/&gt;HRC 50&lt;br/&gt;1.2мм&lt;br/&gt;[Купить]]
+        D2[PRO&lt;br/&gt;14 000 ₽&lt;br/&gt;HRC 56&lt;br/&gt;1.4мм&lt;br/&gt;[Купить]]
+        D3[Heritage&lt;br/&gt;22 000 ₽&lt;br/&gt;HRC 60&lt;br/&gt;1.4мм + серия&lt;br/&gt;[Заказать]]
+    end
+
+    subgraph "Метрики доверия"
+        E1[109 отзывов]
+        E2[700 км на льду]
+        E3[110 кг нагрузка]
+        E4[3 года гарантии]
+    end
+
+    A --&gt; B --&gt; C --&gt; D1
+    C --&gt; D2
+    C --&gt; D3
+    D1 --&gt; E1
+    D2 --&gt; E2
+    D3 --&gt; E4
+
+    style D1 fill:#9fc2e8
+    style D2 fill:#f4b942
+    style D3 fill:#1e4a62,color:#fff</code></pre>
+<table>
+<thead>
+<tr>
+<th>Было</th>
+<th>Стало</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Плашка с одним SKU 001 за 9 200 ₽</td>
+<td>Три параллельных SKU: базовый 9 200 ₽, PRO 14 000 ₽, Heritage 22 000 ₽. Каждый — со своим мини-блоком и CTA</td>
+</tr>
+<tr>
+<td>Subtitle абстрактный</td>
+<td>Subtitle = один из трёх слоганов (см. тексты ниже)</td>
+</tr>
+<tr>
+<td>Hero-метрика: 109 / 700 км / 110 кг</td>
+<td>Добавить: «PRO-серия 14 000 ₽», «Сделано в Ангарске», «Серийный номер на каждом изделии»</td>
+</tr>
+<tr>
+<td>Видео-фон или фото Байкала</td>
+<td>Добавить живое фото/видео со льда. Без lifestyle-фото премиум не продаётся</td>
+</tr>
+</tbody>
+</table>
+<p>Конкретная разметка Hero:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>[Hero Industrial — темный фон, логотип v5 по центру]
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>   v5
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>   ОЗЁРНЫЕ КОНЬКИ
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>   С БАЙКАЛА
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>   Произведено в Ангарске.
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>   Испытано на льду Байкала.
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>   [Базовая линейка] [PRO-серия] [Каталог]
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>   от 7 800 ₽            от 14 000 ₽
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>   ┌─────────────────────────────────────────────┐
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>   │ Три колонки с продуктами                    │
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>   │ ┌────────┐ ┌────────┐ ┌────────┐            │
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>   │ │Базовая │ │PRO     │ │Heritage│            │
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>   │ │9 200 ₽ │ │14 000 ₽│ │22 000 ₽│            │
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>   │ │Сталь 420│ │Термо-  │ │Лимит   │            │
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>   │ │2мм    │ │обработка│ │50 пар  │            │
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>   │ │       │ │56 HRC  │ │        │            │
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>   │ │[Купить]│ │[Купить]│ │[Заказ] │            │
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>   │ └────────┘ └────────┘ └────────┘            │
+<a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>   └─────────────────────────────────────────────┘
+<a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>
+<a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>   ┌─────────────────────────────────────────────┐
+<a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>   │ Trust-полоса                                 │
+<a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>   │ 109 отзывов · 700 км без заточки · PRO-серия │
+<a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>   │ Серийные номера · Расширенная гарантия 3 года │
+<a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>   └─────────────────────────────────────────────┘
+</code></pre></div>
+<h3 id="32">3.2. Каталог: разделить на сегменты<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
+<p>Сейчас одна сетка из 6 карточек. После новой линейки будет 10 SKU. Нужна <strong>фильтрация по сегменту</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Сегмент</th>
+<th>SKU</th>
+<th>Цена</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Базовая линейка</strong></td>
+<td>001, 002, 003, 004</td>
+<td>7 800–9 200 ₽</td>
+</tr>
+<tr>
+<td><strong>PRO-серия</strong></td>
+<td>007 (PRO-Baikal), 008 (PRO-Tour)</td>
+<td>14 000–16 000 ₽</td>
+</tr>
+<tr>
+<td><strong>Heritage</strong></td>
+<td>009 (Baikal-Heritage, лимит 50 шт.)</td>
+<td>22 000 ₽</td>
+</tr>
+<tr>
+<td><strong>Custom</strong></td>
+<td>010 (под заказ 2 недели)</td>
+<td>25 000+ ₽</td>
+</tr>
+<tr>
+<td><strong>Аксессуары</strong></td>
+<td>005, 006</td>
+<td>1 200 ₽</td>
+</tr>
+</tbody>
+</table>
+<p>Визуально — табы сверху или отдельная страница <code>/pro</code>. Простая фильтрация в каталоге не нужна, табы — нужны.</p>
+<h3 id="33-baikal-market-premium-strategy">3.3. Новые секции (по <a href="../Baikal-Market/">Baikal-Market</a> и <a href="../Premium-Strategy/">Premium-Strategy</a>)<a class="headerlink" href="#33-baikal-market-premium-strategy" title="Permanent link">&para;</a></h3>
+<p><strong>Блок «Прокат на Байкале»</strong> (на главной, после Hero).</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>┌────────────────────────────────────────────────┐
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>│ 📍 ТУРЫ И ПРОКАТ НА БАЙКАЛЕ                    │
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>│                                                │
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>│ Мы сотрудничаем с туроператорами:             │
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>│                                                │
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>│ [АльпИндустрия-Тур] [Big Country Travel]      │
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>│ 8 дней / 150 км / 99 000 ₽    7 дней / 120 км │
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>│                                                │
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>│ Коньки — свои. Прокат — у оператора.           │
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>│ Или купите PRO-серию заранее и возьмите с собой│
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>│                                                │
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>│ [Узнать про прокат →]                         │
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>└────────────────────────────────────────────────┘
+</code></pre></div>
+<p><strong>Блок «Испытания»</strong> (видео + фото).</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>┌────────────────────────────────────────────────┐
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>│ ИСПЫТАНО НА БАЙКАЛЕ                           │
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>│                                                │
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>│ [Видео: 700 км за сезон — Антон, Иркутск]    │
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>│                                                │
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>│ Каждое PRO-изделие проходит проверку на льду   │
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>│ перед продажей. 50 км теста без заточки.       │
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>│                                                │
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>│ [Смотреть видео-отчёты →]                      │
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>└────────────────────────────────────────────────┘
+</code></pre></div>
+<p><strong>Блок «Серия PRO: что в ней особенного»</strong>.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>┌────────────────────────────────────────────────┐
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>│ PRO-СЕРИЯ                                      │
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>│                                                │
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>│ В чём отличие от базовой:                     │
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>│ • Термообработка до 56 HRC (базовая — 50 HRC) │
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>│ • Чёрное PVD-покрытие лезвия                  │
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>│ • Серийный номер на изделии                   │
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>│ • Именная подпись мастера                     │
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>│ • Расширенная гарантия 3 года                 │
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>│ • Бесплатная перезаточка через год            │
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>│                                                │
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>│ От 14 000 ₽. Лимит — 100 пар в год.           │
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>│                                                │
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a>│ [Перейти в PRO-серию →]                       │
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a>└────────────────────────────────────────────────┘
+</code></pre></div>
+<p><strong>Блок «Документалка производства»</strong> (встроенное видео).</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>┌────────────────────────────────────────────────┐
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>│ КАК МЫ ДЕЛАЕМ ГРОМ                             │
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>│                                                │
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>│ [Видео 5-8 мин: лазерная резка, заточка,      │
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>│  испытания на льду, имя мастера на изделии]   │
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>│                                                │
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>│ Снято в мастерской в Ангарске, июль 2026 г.    │
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>│                                                │
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>│ [YouTube: все видео →]                         │
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>└────────────────────────────────────────────────┘
+</code></pre></div>
+<h3 id="34">3.4. Цвет и типографика: не трогать<a class="headerlink" href="#34" title="Permanent link">&para;</a></h3>
+<p>Палитра и шрифты уже зафиксированы в <a href="../../06-Design/Brand-Identity/">Brand-Identity</a>. Они работают. Премиум-переход не требует менять цвета — наоборот, тёмный «coal» фон + «bolt» акцент работают на премиум-восприятие лучше, чем тёплые «золото + бордо».</p>
+<p>Что добавить:
+- <strong>PRO-сегмент в Hero получает фон на тон светлее</strong> (отдельная «ice-texture» с лёгким синим). Визуально — PRO «стоит выше» по яркости.
+- <strong>Heritage получает золотую плашку</strong> (как коллекционное вино). Без ярлыка «премиум», через материал упаковки на фото.
+- <strong>Плашки «Лимит 50 пар», «Под заказ 2 недели», «Серия PRO»</strong> — используем существующий янтарь <code>#f4b942</code> как маркер лимитированности. Не вводить новый цвет.</p>
+<hr />
+<h2 id="4">📝 4. Рекомендации по текстам<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<h3 id="41-tone-of-voice">4.1. Tone-of-Voice — сохранить<a class="headerlink" href="#41-tone-of-voice" title="Permanent link">&para;</a></h3>
+<p>В <a href="../Tone-of-Voice/">Tone-of-Voice</a> уже зафиксировано:
+- ❌ «Уникальный», «эксклюзивный», «премиум», «лучший»
+- ✅ Конкретика: «Сталь 420, толщина 2 мм, вес пары 800 г»
+- ✅ Активный залог: «Мы делаем в Ангарске»
+- ✅ Короткие предложения</p>
+<p>Это правильно и для премиум-сегмента тоже. Премиум-покупатель outdoor не ведётся на пафос. Он ведётся на факты.</p>
+<h3 id="42">4.2. Слоганы: варианты для теста<a class="headerlink" href="#42" title="Permanent link">&para;</a></h3>
+<p>Текущий subtitle Hero = «озёрные коньки для открытого льда». Слишком общо.</p>
+<p><strong>Согласованный слоган:</strong></p>
+<blockquote>
+<p>Сделано в Ангарске. Испытано на Байкале.</p>
+</blockquote>
+<p>(Уже зафиксирован в <a href="../Tone-of-Voice/">Tone-of-Voice</a>, остаётся внедрить в Hero.)</p>
+<h3 id="43-pro-">4.3. Карточка PRO-товара: шаблон<a class="headerlink" href="#43-pro-" title="Permanent link">&para;</a></h3>
+<p>По <a href="../Premium-Strategy/">Premium-Strategy</a> у PRO-серии должны быть специфические текстовые блоки. Шаблон:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>[H1] ГРОМ-PRO-Baikal #0247 / 100
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>      от 14 000 ₽
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>[Подзаголовок]
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>Лимитированная серия. Сталь 420, термообработка до 56 HRC.
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>Чёрное PVD-покрытие лезвия.
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>[Имя мастера]
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>Изготовлено: Владимир П.
+<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>Дата: 12 марта 2026 г.
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a>Серия: PRO-Baikal
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a>
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a>[Что отличает от базовой]
+<a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a>• Термообработка до 56 HRC (базовая: 50 HRC)
+<a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a>• Чёрное PVD-покрытие (базовая: полированная сталь)
+<a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a>• Серийный номер на лезвии (базовая: нет)
+<a id="__codelineno-5-17" name="__codelineno-5-17" href="#__codelineno-5-17"></a>• Именная подпись мастера (базовая: нет)
+<a id="__codelineno-5-18" name="__codelineno-5-18" href="#__codelineno-5-18"></a>• Расширенная гарантия 3 года (базовая: 1 год)
+<a id="__codelineno-5-19" name="__codelineno-5-19" href="#__codelineno-5-19"></a>• Бесплатная перезаточка через год (базовая: нет)
+<a id="__codelineno-5-20" name="__codelineno-5-20" href="#__codelineno-5-20"></a>
+<a id="__codelineno-5-21" name="__codelineno-5-21" href="#__codelineno-5-21"></a>[Блок для кого]
+<a id="__codelineno-5-22" name="__codelineno-5-22" href="#__codelineno-5-22"></a>Для тех, кто катает больше 200 км за сезон и хочет серийник
+<a id="__codelineno-5-23" name="__codelineno-5-23" href="#__codelineno-5-23"></a>с именем мастера. Не для прогулочного катания.
+<a id="__codelineno-5-24" name="__codelineno-5-24" href="#__codelineno-5-24"></a>
+<a id="__codelineno-5-25" name="__codelineno-5-25" href="#__codelineno-5-25"></a>[Испытания]
+<a id="__codelineno-5-26" name="__codelineno-5-26" href="#__codelineno-5-26"></a>Тест 50 км на чистом льду Байкала перед продажей. Видео-отчёт.
+<a id="__codelineno-5-27" name="__codelineno-5-27" href="#__codelineno-5-27"></a>
+<a id="__codelineno-5-28" name="__codelineno-5-28" href="#__codelineno-5-28"></a>[Гарантия]
+<a id="__codelineno-5-29" name="__codelineno-5-29" href="#__codelineno-5-29"></a>3 года. Бесплатная перезаточка через 12 месяцев.
+</code></pre></div>
+<h3 id="44-ui-">4.4. Имя мастера в карточке — отдельный UI-элемент<a class="headerlink" href="#44-ui-" title="Permanent link">&para;</a></h3>
+<p>По <a href="../Premium-Strategy/">Premium-Strategy</a> каждый PRO-экземпляр получает табличку с именем мастера и датой. На сайте — это должен быть <strong>видимый блок</strong>, не ссылка. Расположение: под H1, рядом с ценой.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Изготовлено: Владимир П.
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>12 марта 2026 г.
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>Серия: PRO-Baikal, #0247 / 100
+</code></pre></div>
+<p>Шрифт: маленький, моноширинный, цвет <code>#5a7e92</code> (один из оттенков Brand Primary). Не акцент, но видимый.</p>
+<h3 id="45-hrc">4.5. HRC в карточке — обязательно<a class="headerlink" href="#45-hrc" title="Permanent link">&para;</a></h3>
+<p>Сейчас HRC у ГРОМ <strong>не указан</strong>. Это критический промах для премиум-сегмента. Lundhags пишет 58Rc. ГРОМ должен писать свой HRC (предположительно 50–56 после термообработки).</p>
+<p>Шаблон для блока характеристик:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Характеристики
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>─────────────────────────────────────
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>Сталь              420 нержавеющая
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>Толщина лезвия     2 мм
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>Твёрдость          50 HRC (базовая)
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>                   56 HRC (PRO с термообработкой)
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>Покрытие           полированное (базовая)
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>                   PVD чёрное (PRO)
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>Длина              460 / 520 мм
+<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a>Платформа          алюминий 20×20×2 мм
+<a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a>Заклёпки           полнотелые алюминиевые
+<a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a>Крепление          NNN / SNS / Prolink
+<a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a>Вес пары           800 / 880 г (без креплений)
+<a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a>Допустимый вес     до 110 кг
+<a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a>Радиус поворота    4 / 7 м
+<a id="__codelineno-7-16" name="__codelineno-7-16" href="#__codelineno-7-16"></a>Ресурс заточки     ≥ 200 км
+<a id="__codelineno-7-17" name="__codelineno-7-17" href="#__codelineno-7-17"></a>Гарантия           1 год (базовая)
+<a id="__codelineno-7-18" name="__codelineno-7-18" href="#__codelineno-7-18"></a>                   3 года (PRO)
+<a id="__codelineno-7-19" name="__codelineno-7-19" href="#__codelineno-7-19"></a>─────────────────────────────────────
+</code></pre></div>
+<h3 id="46-3">4.6. Блог на главной: превью 3 статей<a class="headerlink" href="#46-3" title="Permanent link">&para;</a></h3>
+<p>В <a href="../../05-Content-Plan/Blog-Topics/">Blog-Topics</a> уже есть темы. Добавить секцию «Из блога» после отзывов:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>┌────────────────────────────────────────────────┐
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>│ ИЗ БЛОГА                                        │
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>│                                                │
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>│ [Фото]  [Фото]  [Фото]                         │
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a>│ 700 км    Как точить   Что взять с             │
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>│ на Байкале байсы       собой на лёд            │
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>│                                                │
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>│ [Все статьи →]                                  │
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>└────────────────────────────────────────────────┘
+</code></pre></div>
+<h3 id="47-faq-sku">4.7. FAQ: расширить под новые SKU<a class="headerlink" href="#47-faq-sku" title="Permanent link">&para;</a></h3>
+<p>Текущие вопросы (по <a href="../../06-Design/Homepage-Layout/">Homepage-Layout</a>) не покрывают PRO-серию. Добавить:</p>
+<ul>
+<li>Чем отличается PRO от базовой?</li>
+<li>Что значит серийный номер и имя мастера на PRO?</li>
+<li>Сколько длится гарантия на PRO? (3 года)</li>
+<li>Что такое перезаточка через год?</li>
+<li>Можно ли купить в рассрочку?</li>
+<li>Доставляете ли за рубеж? (ЕС, Казахстан, Беларусь)</li>
+</ul>
+<h3 id="48-footer">4.8. Слоган подвала (footer)<a class="headerlink" href="#48-footer" title="Permanent link">&para;</a></h3>
+<p>Сейчас (предположительно) стандартный. Заменить на «Испытано на Байкале. Сделано в Ангарске. С 2024 года.»</p>
+<hr />
+<h2 id="5">🧭 5. Рекомендации по структуре<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
+<h3 id="51">5.1. Главная: новая последовательность секций<a class="headerlink" href="#51" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>graph TD
+    A[1. Header sticky&lt;br/&gt;Каталог | PRO | Технология&lt;br/&gt;Туры | Блог | О бренде]
+    A --&gt; B[2. HERO industrial&lt;br/&gt;3 колонки SKU + CTA]
+    B --&gt; C[3. Trust-полоса&lt;br/&gt;109 отзывов · 700 км · HRC 56]
+    C --&gt; D[4. Сегменты&lt;br/&gt;табы Базовая/PRO/Heritage/Custom]
+    D --&gt; E[5. Прокат на Байкале&lt;br/&gt;АльпИндустрия-Тур + Big Country]
+    E --&gt; F[6. Технология&lt;br/&gt;HRC · сталь · платформа · лазер]
+    F --&gt; G[7. Испытания на Байкале&lt;br/&gt;видео + фото со льда]
+    G --&gt; H[8. Как сделано&lt;br/&gt;документалка производства]
+    H --&gt; I[9. PRO-серия&lt;br/&gt;что отличает · мастер · видео]
+    I --&gt; J[10. Отзывы&lt;br/&gt;12 отзывов динамически]
+    J --&gt; K[11. FAQ расширенный]
+    K --&gt; L[12. Контакты + соцсети]
+
+    style B fill:#1e4a62,color:#fff
+    style I fill:#f4b942
+    style H fill:#f4b942
+    style E fill:#9fc2e8</code></pre>
+<h3 id="511">5.1.1. Текстовая развёртка<a class="headerlink" href="#511" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>1. Header (sticky): Каталог | PRO-серия | Технология | Туры | Блог | О бренде | Контакты
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>2. HERO (industrial, тёмный): три колонки SKU (базовая/PRO/Heritage), CTA в каждую
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>3. Trust-полоса: 109 отзывов · 700 км · 56 HRC · PRO-серия · Серийные номера
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>4. Сегменты: табы «Базовая / PRO / Heritage / Custom»
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>5. Прокат на Байкале: АльпИндустрия-Тур + Big Country Travel
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>6. Технология: HRC, сталь, платформа, лазер
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a>7. Испытания на Байкале: видео и фото
+<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a>8. Как сделано: документалка производства
+<a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a>9. PRO-серия отдельно: что отличает, фото мастера, видео
+<a id="__codelineno-9-10" name="__codelineno-9-10" href="#__codelineno-9-10"></a>10. Отзывы: расширить с 3 до 12 (или динамически подгружать)
+<a id="__codelineno-9-11" name="__codelineno-9-11" href="#__codelineno-9-11"></a>11. Калькулятор размера (как есть)
+<a id="__codelineno-9-12" name="__codelineno-9-12" href="#__codelineno-9-12"></a>12. Блог: 3 превью
+<a id="__codelineno-9-13" name="__codelineno-9-13" href="#__codelineno-9-13"></a>13. FAQ (расширенный)
+<a id="__codelineno-9-14" name="__codelineno-9-14" href="#__codelineno-9-14"></a>14. CTA
+<a id="__codelineno-9-15" name="__codelineno-9-15" href="#__codelineno-9-15"></a>15. Footer
+</code></pre></div>
+<h3 id="52-pro-">5.2. Карточка товара: добавить PRO-блоки<a class="headerlink" href="#52-pro-" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>[Галерея]                  | [Информация]
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>                           | H1 + серийный номер + имя мастера
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>                           | Цена + старая цена
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>                           | Таблица характеристик (включая HRC)
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>                           | Калькулятор размера
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>                           | Кнопка «В корзину»
+<a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>                           | Кнопка «Купить в 1 клик»
+<a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a>                           | Trust: гарантия / возврат / доставка
+<a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a>                           | Бейдж: «Лимит 100 пар / год» (если PRO)
+<a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a>
+<a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a>[Блок для PRO]
+<a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a>Изготовлено: Владимир П.
+<a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a>12 марта 2026 г.
+<a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a>Серия: PRO-Baikal, #0247 / 100
+<a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a>Испытания: 50 км на льду Байкала (видео-отчёт прилагается)
+<a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a>
+<a id="__codelineno-10-17" name="__codelineno-10-17" href="#__codelineno-10-17"></a>[Описание]
+<a id="__codelineno-10-18" name="__codelineno-10-18" href="#__codelineno-10-18"></a>[Характеристики — таблица]
+<a id="__codelineno-10-19" name="__codelineno-10-19" href="#__codelineno-10-19"></a>[Видео-обзор]
+<a id="__codelineno-10-20" name="__codelineno-10-20" href="#__codelineno-10-20"></a>[Как использовать]
+<a id="__codelineno-10-21" name="__codelineno-10-21" href="#__codelineno-10-21"></a>[FAQ]
+<a id="__codelineno-10-22" name="__codelineno-10-22" href="#__codelineno-10-22"></a>[Отзывы]
+<a id="__codelineno-10-23" name="__codelineno-10-23" href="#__codelineno-10-23"></a>[Cross-sell]
+<a id="__codelineno-10-24" name="__codelineno-10-24" href="#__codelineno-10-24"></a>[Похожие]
+<a id="__codelineno-10-25" name="__codelineno-10-25" href="#__codelineno-10-25"></a>[CTA]
+</code></pre></div>
+<h3 id="53-pro">5.3. Отдельная страница <code>/pro</code><a class="headerlink" href="#53-pro" title="Permanent link">&para;</a></h3>
+<p>Страница <code>/pro</code> — это <strong>витрина PRO-линейки</strong>, не страница товара. Контент:</p>
+<ul>
+<li>Что такое PRO (500 слов + фото мастера)</li>
+<li>Три карточки: PRO-Baikal / PRO-Tour / Heritage</li>
+<li>Каждый со своим «hero-блоком» (как на главной)</li>
+<li>Таблица сравнения с базовой линейкой</li>
+<li>Видео-документалка производства</li>
+<li>Имена мастеров и их истории</li>
+<li>FAQ по PRO</li>
+</ul>
+<h3 id="54-tours">5.4. Отдельная страница <code>/tours</code><a class="headerlink" href="#54-tours" title="Permanent link">&para;</a></h3>
+<p>Уже есть в <code>apps/web/src/pages/tours</code>. По <a href="../Baikal-Market/">Baikal-Market</a> нужно наполнить:</p>
+<ul>
+<li>АльпИндустрия-Тур: «Путешествие по Байкалу на коньках» (99 000 ₽, 8 дней, 150 км, февраль-март)</li>
+<li>Big Country Travel: добавить если найдено</li>
+<li>Карта с маршрутами</li>
+<li>Фото с реальных туров</li>
+<li>Контакты для бронирования</li>
+</ul>
+<h3 id="55-o-proizvodstve-about">5.5. Страница <code>/o-proizvodstve</code> (или <code>/about</code>)<a class="headerlink" href="#55-o-proizvodstve-about" title="Permanent link">&para;</a></h3>
+<p>Сейчас есть <code>about.astro</code>. Уточнить — есть ли контент. По <a href="../Premium-Strategy/">Premium-Strategy</a> нужна документалка производства. Если не вынесена отдельной страницей — добавить туда:</p>
+<ul>
+<li>200-300 слов о мастерской в Ангарске</li>
+<li>Имена мастеров (с фото и короткой историей)</li>
+<li>Видео с производства</li>
+<li>Числа: «X пар в год, Y км тестов на льду»</li>
+<li>«Сделано в Ангарске. Испытано на Байкале»</li>
+</ul>
+<h3 id="56">5.6. Блог: создать структуру<a class="headerlink" href="#56" title="Permanent link">&para;</a></h3>
+<p>В <a href="../../05-Content-Plan/Blog-Topics/">Blog-Topics</a> есть 30 тем. Сайт сейчас блога не имеет. Создать <code>/blog</code> с превью карточками. Astro-страницы <code>/blog/[slug].astro</code> для отдельных статей.</p>
+<p>Приоритетные темы для первого пула (по <a href="../TRIZ-Strategy/">TRIZ-Strategy</a>):
+- «Как мы делаем ГРОМ» (документалка)
+- «700 км на Байкале за сезон» (история Антона)
+- «PRO-серия: что внутри»
+- «Как выбрать размер лезвия»
+- «Чем ГРОМ отличается от Zandstra и Lundhags»
+- «Как точить байсы»</p>
+<h3 id="57-sravnenie">5.7. Отдельная страница <code>/sravnenie</code> (сравнение)<a class="headerlink" href="#57-sravnenie" title="Permanent link">&para;</a></h3>
+<p>Сравнительная таблица ГРОМ vs GORAA vs Zandstra vs Lundhags. По <a href="../Positioning/">Positioning</a> уже есть в базе. Вынести на сайт как страницу. Это SEO-страница и инструмент принятия решения.</p>
+<h3 id="58-en-">5.8. EN-страницы для блогеров<a class="headerlink" href="#58-en-" title="Permanent link">&para;</a></h3>
+<p>По <a href="../TRIZ-Strategy/">TRIZ-Strategy</a> Michaela Carrot = входной билет в англоязычный рынок. Создать <code>/en/about-production</code> — отдельную страницу на английском с видео, фотографиями мастерской, контактами. Блогер сможет её посмотреть и снять обзор.</p>
+<hr />
+<h2 id="6">📋 6. План изменений по приоритетам<a class="headerlink" href="#6" title="Permanent link">&para;</a></h2>
+<h3 id="p0-07072026">P0 — критично, до 07.07.2026<a class="headerlink" href="#p0-07072026" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Hero: три колонки SKU вместо одной.</strong> Базовая / PRO / Heritage. С ценами и CTA в каждую.</li>
+<li><strong>Таблица характеристик в карточке.</strong> С обязательным HRC.</li>
+<li><strong>Имя мастера + серийный номер в карточке PRO.</strong> Видимый блок под H1.</li>
+<li><strong>Слоган Hero.</strong> Заменить абстрактный на «Сделано в Ангарске. Испытано на Байкале».</li>
+</ol>
+<h3 id="p1-21072026">P1 — до 21.07.2026<a class="headerlink" href="#p1-21072026" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Секция «PRO-серия: что отличает».</strong> Новый блок на главной.</li>
+<li><strong>Секция «Туры и прокат на Байкале».</strong> Новый блок с АльпИндустрия-Тур.</li>
+<li><strong>Страница <code>/pro</code>.</strong> Витрина PRO-линейки.</li>
+<li><strong>FAQ расширить</strong> под PRO и международные заказы.</li>
+<li><strong>Фото производства.</strong> Снять минимум 10 фото мастерской, мастеров, процесса.</li>
+<li><strong>Документалка производства.</strong> Снять 5–8 минут видео.</li>
+</ol>
+<h3 id="p2-21082026">P2 — до 21.08.2026<a class="headerlink" href="#p2-21082026" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Страница <code>/tours</code> наполнить</strong> данными по АльпИндустрия-Тур и Big Country Travel.</li>
+<li><strong>Страница <code>/sravnenie</code></strong> — таблица ГРОМ / GORAA / Zandstra / Lundhags.</li>
+<li><strong>Блог <code>/blog</code>.</strong> Запустить с 6 приоритетными статьями.</li>
+<li><strong>Документалка встроить</strong> в Hero или <code>/about</code>.</li>
+<li><strong>EN-страница <code>/en/about-production</code></strong> для англоязычных блогеров.</li>
+</ol>
+<h3 id="p3-2026">P3 — до конца 2026<a class="headerlink" href="#p3-2026" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Heritage-секция.</strong> Отдельный лендинг для лимитированной партии.</li>
+<li><strong>Custom-калькулятор.</strong> На странице Custom: выбор длины, ширины, формы.</li>
+<li><strong>Telegram-бот для PRO-клуба.</strong> Вход для владельцев PRO-серии.</li>
+<li><strong>Email-рассылка.</strong> Сегментация по типу покупателя (базовая / PRO / прокат).</li>
+<li><strong>Перевод интерфейса на 4-й язык</strong> (немецкий для туров в Скандинавию?).</li>
+</ol>
+<hr />
+<h2 id="7">⚠️ 7. Ограничения<a class="headerlink" href="#7" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Ограничение</th>
+<th>Что это значит для изменений</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../Tone-of-Voice/">Tone-of-Voice</a> запрещает «премиум»</td>
+<td>Тексты PRO — без слова «премиум». Через действие: «PRO-серия», «лимит 50 пар», «серийный номер», «имя мастера»</td>
+</tr>
+<tr>
+<td>ГРОМ — это мастерская в Ангарске, не корпорация</td>
+<td>Имя мастера и фото реальных людей обязательны. Никаких стоковых фото</td>
+</tr>
+<tr>
+<td>ГРОМ не имеет своего YouTube-канала с видео</td>
+<td>Документалку нужно снять. Без видео PRO-позиционирование не сработает</td>
+</tr>
+<tr>
+<td>Сайт сейчас на Astro, деплой через GitHub Pages</td>
+<td>Изменения делаются в <code>apps/web/src/</code>. Изменения в Obsidian — отдельно. Связь — через пересборку</td>
+</tr>
+<tr>
+<td>Шрифтовая база не проверена</td>
+<td>Перед изменением типографики — проверить, реально ли подключены TT Norms Pro и Unbounded. Если нет — это технический долг</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_2">🔗 Связанные документы<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../TRIZ-Strategy/">TRIZ-Strategy</a> — основа стратегии</li>
+<li><a href="../Premium-Strategy/">Premium-Strategy</a> — PRO-линейка</li>
+<li><a href="../Baikal-Market/">Baikal-Market</a> — каналы B2B</li>
+<li><a href="../Research-Plan/">Research-Plan</a> — методология</li>
+<li><a href="../../06-Design/Homepage-Layout/">Homepage-Layout</a></li>
+<li><a href="../../06-Design/Product-Page-Layout/">Product-Page-Layout</a></li>
+<li><a href="../../06-Design/Brand-Identity/">Brand-Identity</a></li>
+<li><a href="../Tone-of-Voice/">Tone-of-Voice</a></li>
+<li><a href="../../01-Project/Assortment/">Assortment</a></li>
+</ul>
+<h2 id="_3">🏷 Теги<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p><code>#site-redesign</code> <code>#ux</code> <code>#copywriting</code> <code>#hero</code> <code>#pro-line</code> <code>#consilium</code> <code>#premium</code> <code>#tourism</code> <code>#baika</code> <code>#grom</code></p>
+<hr />
+<p><em>Создано: 01.07.2026. Метод: аудит текущего кода Astro + сравнение с <a href="../../06-Design/Homepage-Layout/">Homepage-Layout</a> / <a href="../../06-Design/Product-Page-Layout/">Product-Page-Layout</a> / <a href="../../06-Design/Brand-Identity/">Brand-Identity</a> + наложение новых данных из <a href="../TRIZ-Strategy/">TRIZ-Strategy</a>, <a href="../Premium-Strategy/">Premium-Strategy</a>, <a href="../Baikal-Market/">Baikal-Market</a>. Главный вывод: нужно пересобрать Hero под три сегмента (базовая/PRO/Heritage), добавить HRC и имя мастера в карточку, открыть секции «PRO-серия» и «Туры на Байкале», снять документалку производства.</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  К началу
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/11111000000" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@11.4.0/dist/mermaid.min.js"></script>
+      
+        <script src="../../javascripts/mermaid-init.js"></script>
+      
+    
+  </body>
+</html>
