@@ -1,7 +1,7 @@
 # 🛤️ Customer Journey — путь покупателя ГРОМ
 
 > **Назначение:** карта всех точек контакта покупателя с брендом от первого касания до покупки и после. Основа для контент-плана, CRM и оптимизации конверсии.
-> **Метод:** на основе реальных данных (Авито, Drive2, [[Research-Plan]], [[Distribution-Channels]]).
+> **Метод:** на основе реальных данных (Авито, Drive2, [Research-Plan](Research-Plan.md), [Distribution-Channels](Distribution-Channels.md)).
 > **Дата:** 02.07.2026.
 > **Эпистемология:** этапы основаны на гипотезах 🟡, где не подтверждено интервью.
 
@@ -322,7 +322,7 @@ graph LR
 ## 13. Что сделать на основании этой карты
 
 ### Немедленно (P0)
-- [x] Добавить HRC + мастера + серию на сайт ([[Site-Redesign-Plan]])
+- [x] Добавить HRC + мастера + серию на сайт ([Site-Redesign-Plan](Site-Redesign-Plan.md))
 - [ ] Снять документалку производства (5–8 мин)
 - [ ] Бесплатно отправить 3 пары на тест в АльпИндустрию-Тур
 
@@ -341,11 +341,11 @@ graph LR
 
 ## 🔗 Связанные документы
 
-- [[Site-Redesign-Plan]] — что менять на сайте
-- [[Distribution-Channels]] — каналы
-- [[Premium-Strategy]] — для какого сегмента что делаем
-- [[Competitor-Matrix]] — что есть у конкурентов
-- [[Research-Plan]] — гипотезы
+- [Site-Redesign-Plan](Site-Redesign-Plan.md) — что менять на сайте
+- [Distribution-Channels](Distribution-Channels.md) — каналы
+- [Premium-Strategy](Premium-Strategy.md) — для какого сегмента что делаем
+- [Competitor-Matrix](../04-Competitors/Competitor-Matrix.md) — что есть у конкурентов
+- [Research-Plan](Research-Plan.md) — гипотезы
 
 ## 🏷 Теги
 
@@ -353,4 +353,4 @@ graph LR
 
 ---
 
-_Создано: 02.07.2026. Основа: [[Research-Plan]], [[Distribution-Channels]], [[Site-Redesign-Plan]], Авито, Drive2. Все этапы и метрики — гипотезы 🟡, нужна проверка через Яндекс.Метрику и интервью с 10 клиентами._
+_Создано: 02.07.2026. Основа: [Research-Plan](Research-Plan.md), [Distribution-Channels](Distribution-Channels.md), [Site-Redesign-Plan](Site-Redesign-Plan.md), Авито, Drive2. Все этапы и метрики — гипотезы 🟡, нужна проверка через Яндекс.Метрику и интервью с 10 клиентами._

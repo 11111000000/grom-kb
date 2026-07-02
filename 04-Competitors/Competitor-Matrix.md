@@ -1,7 +1,7 @@
 # Конкурентная матрица ГРОМ
 
 > **Назначение:** структурированное сравнение ГРОМ с реальными конкурентами по 18 параметрам. Основа для позиционирования, ценообразования и переговоров с дистрибьюторами.
-> **Метод:** данные из K4SPEED (официальный дистрибьютор Zandstra в РФ), n-skater.ru (Lundhags/Skyllermarks/специализированный магазин), Alpindustria retail, Drive2 отзыв, Google AI overview (Zandstra HRC=60), [[Assortment]] для ГРОМ.
+> **Метод:** данные из K4SPEED (официальный дистрибьютор Zandstra в РФ), n-skater.ru (Lundhags/Skyllermarks/специализированный магазин), Alpindustria retail, Drive2 отзыв, Google AI overview (Zandstra HRC=60), [Assortment](../01-Project/Assortment.md) для ГРОМ.
 > **Дата сбора:** 02.07.2026.
 > **Эпистемология:** все цены ₽ — реальные (K4SPEED и Alpindustria). Параметры (HRC, толщина, вес) — из спецификаций производителей. Где параметр неизвестен — стоит 🟡.
 
@@ -199,12 +199,12 @@ quadrantChart
 
 ## 🔗 Связанные документы
 
-- [[TRIZ-Strategy]] — основа стратегии дифференциации
-- [[Premium-Strategy]] — ценовая лестница 7 800 → 25 000 ₽
-- [[Baikal-Market]] — где конкуренты не представлены
-- [[Market-Size]] — объёмы по сегментам
-- [[Open-Questions]] — гипотезы для проверки
-- [[Research-Plan]] — методология сбора данных
+- [TRIZ-Strategy](../03-Research/TRIZ-Strategy.md) — основа стратегии дифференциации
+- [Premium-Strategy](../03-Research/Premium-Strategy.md) — ценовая лестница 7 800 → 25 000 ₽
+- [Baikal-Market](../03-Research/Baikal-Market.md) — где конкуренты не представлены
+- [Market-Size](Market-Size.md) — объёмы по сегментам
+- [Open-Questions](Open-Questions.md) — гипотезы для проверки
+- [Research-Plan](../03-Research/Research-Plan.md) — методология сбора данных
 
 ## 🏷 Теги
 

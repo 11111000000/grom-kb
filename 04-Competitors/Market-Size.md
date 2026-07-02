@@ -1,12 +1,12 @@
 # 📊 Размер и сегментация рынка озёрных коньков в РФ
 
-> **Обновлено 02.07.2026:** добавлены данные K4SPEED (полная линейка Zandstra в РФ), n-skater.ru (Lundhags/Skyllermarks), Спорт-Марафон, Авито, Google AI Overview. Метод — [[Research-Plan]].
+> **Обновлено 02.07.2026:** добавлены данные K4SPEED (полная линейка Zandstra в РФ), n-skater.ru (Lundhags/Skyllermarks), Спорт-Марафон, Авито, Google AI Overview. Метод — [Research-Plan](../03-Research/Research-Plan.md).
 
 ---
 
 ## 🎯 1. Главный вывод
 
-Российский B2C-рынок **озёрных коньков — микро-ниша в B2C**, но в связке с **B2B-туристическим каналом** (Байкал) — **потенциально объёмный рынок** (до 36 млн ₽/год, см. [[Baikal-Market]]). ГРОМ — единственный серийный производитель в РФ.
+Российский B2C-рынок **озёрных коньков — микро-ниша в B2C**, но в связке с **B2B-туристическим каналом** (Байкал) — **потенциально объёмный рынок** (до 36 млн ₽/год, см. [Baikal-Market](../03-Research/Baikal-Market.md)). ГРОМ — единственный серийный производитель в РФ.
 
 ```mermaid
 graph LR
@@ -224,13 +224,13 @@ pie title Структура рынка по сегментам (шт, оцен�
 
 ## 🔗 12. Связанные документы
 
-- [[Competitor-Matrix]] — детальная таблица по 18 параметрам
-- [[Baikal-Market]] — отдельный расчёт по Байкалу
-- [[Pricing-Model]] — P&L по каждой SKU
-- [[Distribution-Channels]] — каналы продаж
-- [[Research-Plan]] — методология
-- [[Open-Questions]] — гипотезы для проверки
-- [[../03-Research/TRIZ-Strategy]] — стратегия роста
+- [Competitor-Matrix](Competitor-Matrix.md) — детальная таблица по 18 параметрам
+- [Baikal-Market](../03-Research/Baikal-Market.md) — отдельный расчёт по Байкалу
+- [Pricing-Model](../03-Research/Pricing-Model.md) — P&L по каждой SKU
+- [Distribution-Channels](../03-Research/Distribution-Channels.md) — каналы продаж
+- [Research-Plan](../03-Research/Research-Plan.md) — методология
+- [Open-Questions](Open-Questions.md) — гипотезы для проверки
+- [../03-Research/TRIZ-Strategy](../03-Research/TRIZ-Strategy.md) — стратегия роста
 
 [⬅ MOC Competitors](MOC-Competitors.md) | [⬅ Главная](../00-Inbox/README.md)
 

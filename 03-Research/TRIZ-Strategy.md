@@ -69,7 +69,7 @@ graph TD
 
 **Решения:**
 
-1. **Толщина как сегментация.** PRO (1.4 мм, для дикого Байкала) и TOUR (1.25 мм, для подготовленных трасс и экспорта). Разные цены, разные рынки. См. [[Premium-Strategy]] и [[Pricing-Model]].
+1. **Толщина как сегментация.** PRO (1.4 мм, для дикого Байкала) и TOUR (1.25 мм, для подготовленных трасс и экспорта). Разные цены, разные рынки. См. [Premium-Strategy](Premium-Strategy.md) и [Pricing-Model](Pricing-Model.md).
 2. **Платформа сменная.** Крепление на платформе стандартное, лезвие — расходник. Берёшь базовый комплект один раз, потом меняешь лезвие под задачу.
 3. **HRC как маркетинговый аргумент.** Zandstra HRC 60, Lundhags 58. ГРОМ HRC 50. Если дотянуть PRO до 56, Heritage до 60 — уровень премиума. У ГОРAA и самодельных мастеров никто HRC не публикует. Это в плюс.
 
@@ -236,10 +236,10 @@ graph TD
 
 ## 🔗 Связанные документы
 
-- [[Research-Plan]]
-- [[Baikal-Market]]
-- [[Open-Questions]]
-- [[Nordway]]
+- [Research-Plan](Research-Plan.md)
+- [Baikal-Market](Baikal-Market.md)
+- [Open-Questions](../04-Competitors/Open-Questions.md)
+- [Nordway](../04-Competitors/Nordway.md)
 
 ## 🏷 Теги
 

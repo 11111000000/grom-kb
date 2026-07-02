@@ -6,10 +6,10 @@
 - **Новая:** Astro 5 + Tailwind, статика на GitHub Pages (после редизайна)
 
 > Данные для старой версии взяты из:
-> - [[../02-Audit/Technical-Audit.md]] — общий технический аудит
-> - [[../02-Audit/Visual-Audit.md]] — визуальный аудит
-> - [[../02-Audit/Epistemic-Audit.md]] — коррекция данных
-> - [[../02-Audit/UX-Audit.md]] — UX-аудит
+> - [../02-Audit/Technical-Audit.md](../02-Audit/Technical-Audit.md) — общий технический аудит
+> - [../02-Audit/Visual-Audit.md](../02-Audit/Visual-Audit.md) — визуальный аудит
+> - [../02-Audit/Epistemic-Audit.md](../02-Audit/Epistemic-Audit.md) — коррекция данных
+> - [../02-Audit/UX-Audit.md](../02-Audit/UX-Audit.md) — UX-аудит
 
 ---
 

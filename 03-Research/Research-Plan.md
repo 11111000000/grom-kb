@@ -364,8 +364,8 @@ graph LR
 - Средняя скорость wild ice: 20–25 км/ч
 
 **Новые гипотезы:** 18 (33–50)
-**Новые документы:** [[Competitor-Matrix]], [[Pricing-Model]], [[Distribution-Channels]]
-**Обновлено:** [[TRIZ-Strategy]] — нужна корректировка ценовых допущений
+**Новые документы:** [Competitor-Matrix](../04-Competitors/Competitor-Matrix.md), [Pricing-Model](Pricing-Model.md), [Distribution-Channels](Distribution-Channels.md)
+**Обновлено:** [TRIZ-Strategy](TRIZ-Strategy.md) — нужна корректировка ценовых допущений
 
 ---
 

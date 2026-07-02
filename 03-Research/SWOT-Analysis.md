@@ -1,7 +1,7 @@
 # ⚖️ SWOT-анализ ГРОМ
 
 > **Дата:** 02.07.2026
-> **Метод:** экспертный анализ на основе [[Competitor-Matrix]], [[Baikal-Market]], [[Pricing-Model]], [[Customer-Journey]], [[Research-Plan]].
+> **Метод:** экспертный анализ на основе [Competitor-Matrix](../04-Competitors/Competitor-Matrix.md), [Baikal-Market](Baikal-Market.md), [Pricing-Model](Pricing-Model.md), [Customer-Journey](Customer-Journey.md), [Research-Plan](Research-Plan.md).
 
 ---
 
@@ -267,12 +267,12 @@ graph LR
 
 ## 🔗 Связанные документы
 
-- [[Competitor-Matrix]] — детальная таблица конкурентов
-- [[Baikal-Market]] — Байкальский рынок
-- [[Pricing-Model]] — P&L по линейке
-- [[Customer-Journey]] — путь покупателя
-- [[Research-Plan]] — гипотезы
-- [[TRIZ-Strategy]] — стратегия
+- [Competitor-Matrix](../04-Competitors/Competitor-Matrix.md) — детальная таблица конкурентов
+- [Baikal-Market](Baikal-Market.md) — Байкальский рынок
+- [Pricing-Model](Pricing-Model.md) — P&L по линейке
+- [Customer-Journey](Customer-Journey.md) — путь покупателя
+- [Research-Plan](Research-Plan.md) — гипотезы
+- [TRIZ-Strategy](TRIZ-Strategy.md) — стратегия
 
 ## 🏷 Теги
 
@@ -280,4 +280,4 @@ graph LR
 
 ---
 
-_Создано: 02.07.2026. Основа: [[Competitor-Matrix]], [[Baikal-Market]], [[Pricing-Model]], [[Customer-Journey]], [[Research-Plan]]. Все оценки вероятностей и влияний — экспертные, помечены 🟡._
+_Создано: 02.07.2026. Основа: [Competitor-Matrix](../04-Competitors/Competitor-Matrix.md), [Baikal-Market](Baikal-Market.md), [Pricing-Model](Pricing-Model.md), [Customer-Journey](Customer-Journey.md), [Research-Plan](Research-Plan.md). Все оценки вероятностей и влияний — экспертные, помечены 🟡._

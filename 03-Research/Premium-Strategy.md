@@ -6,7 +6,7 @@
 **Метод:** диалектика, маркетинговый ТРИЗ, customer journey в премиум-сегменте.
 **Контекст:** ГРОМ на рынке с ценой ниже Lundhags (€335 ≈ 32 800 ₽) и Zandstra Touring (15 990 ₽ в РФ) — но не дотягивает до них по позиционированию. В базе 109 отзывов, рейтинг 5.00, делает Ангарск.
 
-**Обновлено 02.07.2026:** добавлены реальные цены K4SPEED (Zandstra Isvidda 18 135₽, Competition 22 990₽) и Skyllermarks (через n-skater.ru). ГРОМ конкурирует в новых подсегментах, см. [[Competitor-Matrix]].
+**Обновлено 02.07.2026:** добавлены реальные цены K4SPEED (Zandstra Isvidda 18 135₽, Competition 22 990₽) и Skyllermarks (через n-skater.ru). ГРОМ конкурирует в новых подсегментах, см. [Competitor-Matrix](../04-Competitors/Competitor-Matrix.md).
 
 ---
 
@@ -354,11 +354,11 @@ quadrantChart
 
 ## 🔗 Связанные документы
 
-- [[Research-Plan]]
-- [[Baikal-Market]]
-- [[TRIZ-Strategy]]
-- [Positioning](../03-Research/Positioning.md)
-- [Tone-of-Voice](../03-Research/Tone-of-Voice.md)
+- [Research-Plan](Research-Plan.md)
+- [Baikal-Market](Baikal-Market.md)
+- [TRIZ-Strategy](TRIZ-Strategy.md)
+- [Positioning](Positioning.md)
+- [Tone-of-Voice](Tone-of-Voice.md)
 - [Assortment](../01-Project/Assortment.md)
 - [Brand-Identity](../06-Design/Brand-Identity.md)
 

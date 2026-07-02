@@ -1,7 +1,7 @@
 # Карта каналов сбыта ГРОМ
 
 > **Назначение:** систематизировать все каналы, через которые ГРОМ может достучаться до покупателя, оценить ёмкость и трудоёмкость.
-> **Метод:** кабинетное исследование, данные из [[Baikal-Market]], K4SPEED, Спорт-Марафон, Alpindustria, n-skater.ru, Авито, Drive2.
+> **Метод:** кабинетное исследование, данные из [Baikal-Market](Baikal-Market.md), K4SPEED, Спорт-Марафон, Alpindustria, n-skater.ru, Авито, Drive2.
 > **Дата:** 02.07.2026.
 > **Эпистемология:** оценки ёмкости — гипотетические 🟡, где не подтверждены реальными продажами.
 
@@ -104,7 +104,7 @@ graph TB
 | **Ожидаемые продажи** | 12–20 пар/мес |
 | **Статус** | работает, нужна переделка Hero под 3 SKU |
 | **Слабые места** | нет HRC, нет мастера, нет PRO/Heritage |
-| **Что делать** | см. [[Site-Redesign-Plan]] |
+| **Что делать** | см. [Site-Redesign-Plan](Site-Redesign-Plan.md) |
 
 ### 3.2. P0 — Авито (C2C-эффект, фактически D2C)
 
@@ -452,7 +452,7 @@ graph LR
 ## 11. Что делать в первую очередь (roadmap)
 
 ### Месяц 1 (июль 2026)
-- [x] Сайт: добавить HRC, мастера, серийный номер ([[Site-Redesign-Plan]])
+- [x] Сайт: добавить HRC, мастера, серийный номер ([Site-Redesign-Plan](Site-Redesign-Plan.md))
 - [x] Telegram-канал @grom38 (создать)
 - [ ] Авито: магазин ГРОМ (не профиль)
 - [ ] Написать АльпИндустрия-Тур (Андрей Щёкотов)
@@ -483,12 +483,12 @@ graph LR
 
 ## 🔗 Связанные документы
 
-- [[Site-Redesign-Plan]] — что менять на сайте
-- [[Premium-Strategy]] — PRO/Heritage/Custom
-- [[Baikal-Market]] — детально по B2B-каналам Байкала
-- [[TRIZ-Strategy]] — почему каналы выбраны именно эти
-- [[Pricing-Model]] — экономика каналов
-- [[Research-Plan]] — гипотезы по каналам
+- [Site-Redesign-Plan](Site-Redesign-Plan.md) — что менять на сайте
+- [Premium-Strategy](Premium-Strategy.md) — PRO/Heritage/Custom
+- [Baikal-Market](Baikal-Market.md) — детально по B2B-каналам Байкала
+- [TRIZ-Strategy](TRIZ-Strategy.md) — почему каналы выбраны именно эти
+- [Pricing-Model](Pricing-Model.md) — экономика каналов
+- [Research-Plan](Research-Plan.md) — гипотезы по каналам
 
 ## 🏷 Теги
 
